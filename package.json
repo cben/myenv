@@ -1,6 +1,6 @@
 {
   "dependencies": {
-    "@slidev/cli": "^52.1.0",
+    "@slidev/cli": "^53.0.0",
     "@snyk/protect": "^1.657.0",
     "clipboard-cli": "^5.0.0",
     "download-github-release": "^0.3.2",
